@@ -1,0 +1,5 @@
+{
+  "name": "MEDSHOP",
+  "description": "An online market shop where customers can order products like dresses, trousers, and shoes, with TMONEY and MOOVMONEY payment options.",
+  "requestFramePermissions": []
+}
